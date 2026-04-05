@@ -1,16 +1,24 @@
-## Hi there 👋
+# Nuno Boloto
 
-<!--
-**Arcanjo-Gabriel/Arcanjo-Gabriel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profissional em transição de carreira para a área de Tecnologia e Cibersegurança.
 
-Here are some ideas to get you started:
+Com uma base sólida em operações complexas e logística especializada, estou focado no desenvolvimento de competências técnicas. Combino a precisão operacional com a crescente proficiência em sistemas de TI e segurança da informação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Cibersegurança - Percurso Prático (TryHackMe)
+
+Aqui pode acompanhar o meu desenvolvimento prático e os laboratórios que completei em segurança da informação:
+
+<div align="center">
+  <a href="https://tryhackme.com/p/nuno.boloto">
+    <img src="https://tryhackme-badges.vercel.app/api/user/nuno.boloto" alt="Perfil do TryHackMe de Nuno Boloto" width="400">
+  </a>
+</div>
+
+## Certificações e Formação Técnica
+
+* **ISC2**: Certified in Cybersecurity (CC)
+* **Google**: IT Support Professional Certificate
+* **Cisco**: Networking and Cybersecurity
+
+---
+*Este perfil do GitHub e o resumo no LinkedIn (`https://tryhackme.com/p/nuno.boloto`) são as minhas plataformas principais para demonstrar progresso e competências.*
