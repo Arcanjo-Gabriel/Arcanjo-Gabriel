@@ -9,8 +9,8 @@ Com uma base sólida em operações complexas e logística especializada, estou 
 Aqui pode acompanhar o meu desenvolvimento prático e os laboratórios que completei em segurança da informação:
 
 <div align="center">
-  <a href="https://tryhackme.com/p/nuno.boloto">
-    <img src="https://tryhackme-badges.vercel.app/api/user/nuno.boloto" alt="Perfil do TryHackMe de Nuno Boloto" width="400">
+  <a href="https://tryhackme.com/p/nuno.boloto" target="_blank">
+    <img src="https://img.shields.io/badge/TryHackMe-Perfil%20Público-00bc8c?style=for-the-badge&logo=tryhackme&logoColor=white" alt="Perfil do TryHackMe" height="40">
   </a>
 </div>
 
