@@ -14,6 +14,16 @@ Here you can follow my practical development and the information security labs I
   </a>
 </div>
 
+## Support my work
+
+I love building software and sharing my projects on [GitHub](https://github.com/Arcanjo-Gabriel?tab=repositories). If you enjoy my work and would like to support it, you can buy me a coffee:
+
+<div align="center">
+  <a href="https://buymeacoffee.com/arcanjogabriel" target="_blank">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="40">
+  </a>
+</div>
+
 ## Certifications and Technical Training
 
 * **ISC2**: Certified in Cybersecurity (CC)
